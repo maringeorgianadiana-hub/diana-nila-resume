@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diana Nilă | Senior Digital Marketing Specialist</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ======================
+           GLOBAL STYLES
+        ====================== */
+        body {
+            margin: 0;
+            font-family: 'Open Sans', sans-serif;
+            background: #f4f6f9;
+            line-height: 1.6;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1300px;
+            margin: 40px auto;
+            background: #ffffff;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+        }
+
+        /* ======================
+           SIDEBAR
+        ====================== */
+        .sidebar {
+            width: 32%;
+            background: #1E1E2F;
+            color: #ffffff;
+            padding: 45px 35px;
+        }
+
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .sidebar h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .sidebar h2 {
+            font-size: 14px;
+            font-weight: 400;
+            color: #2962FF;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-weight: 600;
+            font-size: 13px;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #FF5A5F;
+        }
+
+        .contact p i {
+            margin-right: 8px;
+            color: #2962FF;
+        }
+
+        /* Skills */
+        .skill {
+            margin-bottom: 18px;
+        }
+
+        .skill-name {
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        .skill-bar {
+            background: #2f2f45;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 12px;
+        }
+
+        .skill-level {
+            height: 12px;
+            background: #2962FF;
+        }
+
+        /* Soft Skills */
+        .soft-skills span {
+            display: inline-block;
+            background: #2962FF;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            margin: 5px 5px 0 0;
+        }
+
+        /* Certifications */
+        .certifications ul {
+            padding-left: 18px;
+            font-size: 13px;
+        }
+
+        .certifications li {
+            margin-bottom: 6px;
+        }
+
+        /* ======================
+           MAIN CONTENT
+        ====================== */
+        .main {
+            width: 68%;
+            padding: 60px;
+        }
+
+        .main h3 {
+            font-family: 'Poppins', sans-serif;
+            margin-top: 40px;
+        }
+
+        .highlight-box {
+            background: #f1f5ff;
+            padding: 25px;
+            border-left: 6px solid #2962FF;
+            margin-bottom: 35px;
+        }
+
+        .job {
+            margin-bottom: 35px;
+        }
+
+        .job h4 {
+            margin: 0;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .job span {
+            font-size: 14px;
+            color: gray;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            font-weight: 600;
+            color: #2962FF;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ======================
+             SIDEBAR
+        ====================== -->
+        <aside class="sidebar">
+
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQFxMqvBIeEruQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1688130891307?e=1772668800&v=beta&t=w0w-j2DR24-SWWeyOMesNgAdaUNjbIq_eOR-tpMtHhk" alt="Diana Nila" class="profile-img">
+
+            <h1>Diana Nila</h1>
+            <h2>Senior Digital Marketing Specialist</h2>
+
+            <div class="section-title">Contact</div>
+            <div class="contact">
+                <p><i class="fas fa-envelope"></i> maringeorgianadiana@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +40 72291577</p>
+                <p><i class="fab fa-linkedin"></i> www.linkedin.com/in/diana-nila</p>
+                <p><i class="fas fa-location-dot"></i> Bucharest Metropolitan Area</p>
+            </div>
+
+            <div class="section-title">Platforms & Skills</div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <i class="fab fa-google"></i> Google Ads 
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 90%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <i class="fab fa-facebook"></i> Meta Ads 
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 90%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <i class="fas fa-palette"></i> Canva 
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 100%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <i class="fas fa-envelope-open-text"></i> Email Marketing 
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width: 60%;"></div>
+                </div>
+            </div>
+
+            <div class="section-title">Soft Skills</div>
+            <div class="soft-skills">
+                <span>Creative Thinking</span>
+                <span>Quick Learning</span>
+                <span>Copywriting Skills</span>
+                <span>Time Management</span>
+                <span>Teamwork</span>
+                <span>Adaptability</span>
+                <span>Attention to Details</span>
+            </div>
+
+            <div class="section-title">Certifications</div>
+            <div class="certifications">
+
+                <h4><i class="fas fa-robot"></i> Great Learning (2026)</h4>
+                <ul>
+                    <li>AI in Digital Marketing — Credential ID: GJUPKNQZ</li>
+                    <li>Building Intelligent AI Agents — Credential ID: BULYNEPL</li>
+                    <li>Introduction to Power BI Analyst — Credential ID: NLELZRNL</li>
+                    <li>Data Visualization with Power BI — Credential ID: MWRLIFIM</li>
+                </ul>
+
+                <h4><i class="fas fa-code"></i> Crystal Mind Academy</h4>
+                <ul>
+                    <li>Programator Web1 (HTML/CSS) — Credential ID: CMA88627F (May 2017)</li>
+                </ul>
+
+                <h4><i class="fas fa-envelope"></i> Lavender Email Wizard (2026)</h4>
+                <ul>
+                    <li>Email 201 Sales Certification — Credential ID: chepuieohy</li>
+                    <li>Email 101 Sales Certification — Credential ID: burki25zq5</li>
+                </ul>
+
+                <h4><i class="fas fa-chart-line"></i> HubSpot Academy</h4>
+                <ul>
+                    <li>HubSpot SEO — ID: 95087738f5354296b362f7a1016e55a4 (Expires Feb 2027)</li>
+                    <li>Email Marketing (Expires May 2026)</li>
+                    <li>HubSpot Inbound Certification (Expires Jun 2026)</li>
+                </ul>
+
+                <h4><i class="fas fa-mail-bulk"></i> Intuit Mailchimp</h4>
+                <ul>
+                    <li>Mailchimp Foundations (May 2023)</li>
+                </ul>
+
+                <h4><i class="fas fa-handshake"></i> impact.com (Affiliate & Partnerships)</h4>
+                <ul>
+                    <li>Affiliate & Partnerships Industry — Expert</li>
+                    <li>Associate</li>
+                    <li>Fundamentals</li>
+                    <li>Influencer Partnerships</li>
+                    <li>Digital Partnerships Industry Training for Partners</li>
+                    <li>Product Training — Expert / Associate / Fundamentals</li>
+                    <li>Product Publisher Training for Partners — Expert</li>
+                </ul>
+
+                <h4><i class="fab fa-google"></i> Google Digital Academy (Skillshop)</h4>
+                <ul>
+                    <li>Google Ads Search Certification — ID: 11638884 (Expires Jan 2027)</li>
+                    <li>Google Ads Display Certification — ID: 116531014 (Expires Jan 2027)</li>
+                    <li>Google Ads Video Certification — ID: 116612210 (Expires Jan 2027)</li>
+                    <li>Google Analytics Certification (Expires Jan 2027)</li>
+                    <li>Atelierul Digital</li>
+                </ul>
+
+                <h4><i class="fab fa-linkedin"></i> LinkedIn Learning</h4>
+                <ul>
+                    <li>Advanced Google Analytics</li>
+                    <li>Remarketing Strategies with Google Ads & Analytics</li>
+                    <li>Learning Google Tag Manager</li>
+                    <li>Google Ads Essential Training</li>
+                    <li>Advertising on Facebook & Twitter</li>
+                    <li>Google Analytics Essential Training</li>
+                    <li>Email & Newsletter Marketing Foundations</li>
+                    <li>Social Media Marketing Foundations</li>
+                    <li>SEO Foundations</li>
+                    <li>Advanced Branding</li>
+                    <li>Growth Hacking Foundations</li>
+                    <li>Online Marketing Foundations</li>
+                    <li>Communicating with Diplomacy & Tact</li>
+                    <li>Writing with Impact</li>
+                    <li>Making Quick Decisions</li>
+                    <li>Lead Generation Foundations</li>
+                    <li>Tips for Writing Business Emails</li>
+                    <li>Time Management Fundamentals</li>
+                    <li>Content Marketing Foundations</li>
+                    <li>Unique Ways to Generate Creative Ideas</li>
+                </ul>
+            </div>
+
+            <div class="section-title">Languages</div>
+            <p>English – Full Professional</p>
+            <p>Spanish – Elementary</p>
+            <p>French – Elementary</p>
+
+        </aside>
+
+        <!-- ======================
+             MAIN CONTENT
+        ====================== -->
+        <main class="main">
+
+            <h3>Professional Summary</h3>
+            <p>
+                At Ipsos Interactive Services,
+                I have built a career centered on digital acquisition,
+                performance marketing, and global survey community growth.
+                I specialize in designing and managing multi-country lead
+                generation campaigns across EU, North America, LATAM, and MENA markets.
+            </p>
+
+            <div class="highlight-box">
+                <strong><i class="fas fa-chart-line"></i> Strategic Impact</strong>
+                <ul>
+                    <li>Managed international lead campaigns across EU, NA & LATAM.</li>
+                    <li>Delivered platform training & consultancy for regional teams.</li>
+                    <li>Expanded acquisition strategies through DOOH & SEO research.</li>
+                    <li>Aligned marketing strategy with research quality standards.</li>
+                </ul>
+            </div>
+
+            <h3>Professional Experience</h3>
+
+            <div class="job">
+                <h4>Senior Digital Marketing Specialist</h4>
+                <span>Ipsos Interactive Services | June 2023 – Present | Bucharest</span>
+                <ul>
+                    <li>Lead international digital acquisition campaigns.</li>
+                    <li>Develop and optimize paid advertising strategies.</li>
+                    <li>Manage global recruitment projects for surveys.</li>
+                    <li>Provide structured training sessions for regional teams.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h4>Digital Marketing Specialist</h4>
+                <span>Ipsos Interactive Services | June 2021 – June 2023</span>
+                <ul>
+                    <li>Managed performance-driven campaigns.</li>
+                    <li>Optimized acquisition funnels across Google & Meta.</li>
+                    <li>Supported international panel growth strategies.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h4>Digital Marketing Assistant</h4>
+                <span>Ipsos Interactive Services | Oct 2019 – June 2021</span>
+                <ul>
+                    <li>Supported campaign setup and reporting.</li>
+                    <li>Assisted in performance analysis.</li>
+                </ul>
+            </div>
+
+<div class="job">
+<h4>Reception Assistant</h4>
+<span>Ipsos Interactive Services | Nov 2017 – Oct 2019</span>
+<ul>
+<li>Meeting and greeting visitors and clients.</li>
+<li>Managed administrative operations and documentation.</li>
+<li>Handled phone calls and internal communications.</li>
+</ul>
+</div>
+<div class="job">
+<h4>Internship Communication & Marketing</h4>
+<span>Ipsos Interactive Services | Jan 2019 – Apr 2019</span>
+<ul>
+<li>Prepared marketing materials for internal communication.</li>
+<li>Updated and managed company intranet content.</li>
+</ul>
+</div>
+
+
+<div class="job">
+<h4>Customer Care Agent</h4>
+<span>Vola.ro | Aug 2017 – Nov 2017</span>
+<ul>
+<li>Made online reservations.</li>
+<li>Promoted company services.</li>
+<li>Provided pre- and post-sale assistance.</li>
+</ul>
+</div>
+<div class="job">
+<h4>Sales Consultant</h4>
+<span>HUMANIC | Jul 2016 – Aug 2016 | Bucharest</span>
+<ul>
+<li>Greeting customers in a professional manner.</li>
+<li>Maintaining and arranging merchandise in store.</li>
+<li>Followed up with clients to ensure product satisfaction.</li>
+</ul>
+</div>
+
+            <h3>Education</h3>
+
+            <p>
+                <strong>Master’s Degree – Social Media & Online Marketing</strong><br>
+                SNSPA | 2017 – 2019
+            </p>
+
+            <p>
+                <strong>Bachelor’s Degree – Management</strong><br>
+                SNSPA | 2014 – 2017
+            </p>
+<h3>Publications</h3>
+
+<div class="job">
+<h4>Branding in Social Media. Using LinkedIn in Personal Brand Communication</h4>
+<span>Elsevier · Jun 10, 2021</span>
+<p>
+A study on communications/marketing and recruitment/human resources specialists’ perception.
+<br>
+Published in: <strong>Social Sciences & Humanities Open</strong>
+</p>
+</div>
+            <div class="footer">
+                Growth should be challenging — and fulfilling.
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
